@@ -40,10 +40,10 @@ The system distinguishes two roles: **Reader** and **Librarian**.
   *(Upload your images to `docs/images/` and update the links below)*
   
   **Client Architecture:**
-  ![Client UML](docs/images/client_uml.png)
+  ![Client UML](docs/images/UML-diagramm-client.png)
   
   **Server Architecture:**
-  ![Server UML](docs/images/server_uml.png)
+  ![Server UML](docs/images/UML-diagramm-server.png)
 </details>
 
 ## 🖥 User Interface (Java Swing)
@@ -54,13 +54,13 @@ The system distinguishes two roles: **Reader** and **Librarian**.
   *(Upload your screenshots to `docs/images/` and update the links below)*
   
   **Welcome Screen:**
-  ![Welcome Screen](docs/images/welcome_screen.png)
+  ![Welcome Screen](docs/images/welcome-screen.png)
   
   **Reader Menu:**
-  ![Reader Menu](docs/images/reader_menu.png)
+  ![Reader Menu](docs/images/user-menu-screen.png)
   
   **Action Confirmation:**
-  ![Confirmation Screen](docs/images/confirmation.png)
+  ![Confirmation Screen](docs/images/confirmation-screen.png)
 </details>
 
 ## 🚀 How to Run
@@ -69,7 +69,7 @@ The system distinguishes two roles: **Reader** and **Librarian**.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/library-client-server-java.git
+   git clone https://github.com/a44morningstar/library-client-server-java.git
 
 2. **Run the Server:**
    Navigate to `src/server/LibraryServer.java` and run the `main` method.
@@ -88,7 +88,7 @@ The system distinguishes two roles: **Reader** and **Librarian**.
 
 The complete coursework report (in Russian), including the technical specification, detailed algorithm descriptions, and testing results, is available here:
 
-👉 **[Download Coursework Report (PDF)](docs/Coursework_Kuzmina.pdf)**
+👉 **[Download Coursework Report (PDF)](docs/Coursework_2_year_KuzminaAA.pdf)**
 
 ## 👨‍🎓 Author
 
