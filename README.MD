@@ -37,8 +37,6 @@ The system distinguishes two roles: **Reader** and **Librarian**.
 <details>
   <summary><b>View UML Diagrams (Click to expand)</b></summary>
   
-  *(Upload your images to `docs/images/` and update the links below)*
-  
   **Client Architecture:**
   ![Client UML](docs/images/UML-diagramm-client.png)
   
@@ -50,8 +48,6 @@ The system distinguishes two roles: **Reader** and **Librarian**.
 
 <details>
   <summary><b>View UI Screenshots (Click to expand)</b></summary>
-
-  *(Upload your screenshots to `docs/images/` and update the links below)*
   
   **Welcome Screen:**
   ![Welcome Screen](docs/images/welcome-screen.png)
